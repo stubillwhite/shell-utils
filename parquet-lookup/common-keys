@@ -6,10 +6,10 @@ SCRIPT_DIR=$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")
 # shellcheck source=data-versions
 source "${SCRIPT_DIR}/data-versions"
 
-DATASET=openalex-ani
+DATASET=ani
 
-mhub="mhub-${DATASET}-${MHUB_OPENALEX_VERSION:0:8}.duckdb"
-rdp="rdp-${DATASET}-${RDP_OPENALEX_VERSION:0:8}.duckdb"
+mhub="mhub-${DATASET}-${MHUB_VERSION:0:8}.duckdb"
+rdp="rdp-${DATASET}-${RDP_VERSION:0:8}.duckdb"
 
 echo "Finding common keys in ${mhub} and ${rdp}"
 

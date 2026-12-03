@@ -122,4 +122,8 @@ for id in "${ids[@]}"; do
     collect_samples "$id" || result=1
 done
 open ./upload || result=1
+
+rm upload.zip
+zip -r "upload.zip" "./upload/"
+
 exit "$result"
